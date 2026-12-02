@@ -68,6 +68,8 @@ Make it easier for anyone to contribute to WordPress by putting three things in 
 10. [x] **Optional:** opened https://github.com/WordPress/contributor-toolkit/discussions/804 on `WordPress/contributor-toolkit` (2026-12-02), asking whether meetings or starter tasks belong in the Toolkit.
 11. [ ] **Before Dec 22, reply to everyone** who responds. Replies slow down over the holidays.
 
+> **Lead (2026-12-02):** a WordCamp Asia 2027 Contributor Day organizer (Penang, 9–11 April 2027) is building an onboarding tool and offered to join forces. They are still defining scope and will get back to us. Possible fit: a Contributor Day mode that shows tasks for the teams at one event. Do not build this until they confirm what they need.
+
 ### Phase 3: Collect feedback and decide (Dec 4–18)
 
 12. [ ] **Open a GitHub issue for each piece of feedback**, labelled `feedback`.
