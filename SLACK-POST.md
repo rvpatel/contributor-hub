@@ -2,9 +2,9 @@
 
 ## Before posting
 
-- [ ] The GitHub repo is public and `README.md` has screenshots.
-- [ ] The Playground link opens the plugin and both tabs load data.
-- [ ] Replace `[PLAYGROUND LINK]` and `[REPO LINK]` below, then open each link once to check it.
+- [x] The GitHub repo is public and `README.md` has screenshots.
+- [x] The Playground link opens the plugin and all tabs load data (checked 2026-12-02).
+- [x] Links filled in and checked (2026-12-02).
 - [ ] Update the task count if it has changed a lot. The Starter tasks tab shows the current number.
 
 ## When
@@ -33,8 +33,8 @@ Hi Meta team 👋 I've built a small plugin prototype and would love feedback be
 
 It's read-only and uses only public APIs. Core Trac blocks automated requests, so Trac is linked rather than listed.
 
-Try it in Playground (no install): [PLAYGROUND LINK]
-Code: [REPO LINK]
+Try it in Playground (no install): https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/rvpatel/contributor-hub/trunk/blueprint.json
+Code: https://github.com/rvpatel/contributor-hub
 
 I know about the Contributor Toolkit and the Contributor Dashboard pilot, and I don't want to duplicate them. Two questions:
 1. Is this useful to you or to newcomers you mentor?

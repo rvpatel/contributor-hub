@@ -1,6 +1,6 @@
 # Contributor Hub: plan
 
-Last updated: 2026-12-01
+Last updated: 2026-12-02
 
 ## Goal
 
@@ -42,24 +42,24 @@ Make it easier for anyone to contribute to WordPress by putting three things in 
 
 ### Phase 1: Publish the prototype (Dec 1–2)
 
-1. [ ] **Initialize git** in `c:\xampp\htdocs\contributor-hub`.
+1. [x] **Initialize git** in `c:\xampp\htdocs\contributor-hub`.
    - Before committing, check that the author is `rvpatel <ravipatelb07272@gmail.com>`.
    - Add a `.gitignore` that ignores `vendor/`, `node_modules/` and `*.zip`.
-2. [ ] **Create a public GitHub repo** at `rvpatel/contributor-hub` and push to the `trunk` branch.
-3. [ ] **Add `blueprint.json`** so anyone can try the plugin in WordPress Playground:
+2. [x] **Create a public GitHub repo** at `rvpatel/contributor-hub` and push to the `trunk` branch.
+3. [x] **Add `blueprint.json`** so anyone can try the plugin in WordPress Playground:
    - Install the plugin from the GitHub repo. Check the current resource type, such as `git:directory`, in the Playground docs.
    - Set `"login": true`.
    - Set `"landingPage": "/wp-admin/admin.php?page=contributor-hub"`.
    - Enable networking (`"features": { "networking": true }`) so the plugin can reach the APIs.
-4. [ ] **Test the Playground link.** Confirm that both APIs load from inside Playground. Playground runs in the browser, so this depends on CORS. If one fails, note it in the README.
-5. [ ] **Take screenshots** of each tab and the Dashboard widget, and save them as `.github/screenshots/`.
-6. [ ] **Write `README.md` for GitHub.** It's separate from `readme.txt`, which is for wordpress.org. It should include:
+4. [x] **Test the Playground link.** Done 2026-12-02: both APIs allow Playground (CORS), and all three tabs load live data there.
+5. [x] **Take screenshots** of each tab (the widget is empty on a fresh Playground site, by design), and save them as `.github/screenshots/`.
+6. [x] **Write `README.md` for GitHub.** It's separate from `readme.txt`, which is for wordpress.org. It should include:
    - what the plugin does,
    - the Playground link,
    - the screenshots,
    - how to run it locally,
    - how to give feedback.
-7. [ ] **Open every link** in the README and the Slack post, and fix any that don't work.
+7. [x] **Open every link** in the README and the Slack post, and fix any that don't work.
 
 ### Phase 2: Share it (Dec 2–4, 14:00–16:00 UTC)
 
