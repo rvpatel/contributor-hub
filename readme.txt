@@ -1,5 +1,5 @@
 === Contributor Hub ===
-Contributors: ravipatel
+Contributors: ravipatel, mavlers
 Tags: contributors, community, meetings, make wordpress, good first issue
 Requires at least: 6.5
 Tested up to: 7.2
