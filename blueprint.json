@@ -1,0 +1,32 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"meta": {
+		"title": "Contributor Hub",
+		"description": "Upcoming Make WordPress meetings and beginner-friendly tasks across the WordPress project.",
+		"author": "rvpatel",
+		"categories": [ "Contributing" ]
+	},
+	"landingPage": "/wp-admin/admin.php?page=contributor-hub",
+	"preferredVersions": {
+		"php": "8.3",
+		"wp": "latest"
+	},
+	"features": {
+		"networking": true
+	},
+	"login": true,
+	"steps": [
+		{
+			"step": "installPlugin",
+			"pluginData": {
+				"resource": "git:directory",
+				"url": "https://github.com/rvpatel/contributor-hub",
+				"ref": "trunk",
+				"refType": "branch"
+			},
+			"options": {
+				"activate": true
+			}
+		}
+	]
+}

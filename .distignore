@@ -1,0 +1,9 @@
+/.git
+/.github
+/tests
+/.distignore
+/.gitignore
+/phpcs.xml.dist
+/PLAN.md
+/SLACK-POST.md
+/blueprint.json
