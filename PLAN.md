@@ -63,8 +63,8 @@ Make it easier for anyone to contribute to WordPress by putting three things in 
 
 ### Phase 2: Share it (Dec 2–4, 14:00–16:00 UTC)
 
-8. [ ] **Post in #meta.** Use the draft in [SLACK-POST.md](SLACK-POST.md) and replace the link placeholders.
-9. [ ] **Post a short follow-up in #contributor-dashboard** that links to the #meta post.
+8. [x] **Post in #meta.** Posted 2026-12-02: https://wordpress.slack.com/archives/C02QB8GMM/p1796220030972339 Use the draft in [SLACK-POST.md](SLACK-POST.md) and replace the link placeholders.
+9. [x] **Post a short follow-up in #contributor-dashboard** (posted 2026-12-02) that links to the #meta post.
 10. [ ] **Optional:** open a GitHub Discussion or issue on `WordPress/contributor-toolkit` asking whether meetings or starter tasks belong in the Toolkit.
 11. [ ] **Before Dec 22, reply to everyone** who responds. Replies slow down over the holidays.
 
