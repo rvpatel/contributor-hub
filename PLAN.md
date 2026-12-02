@@ -83,6 +83,14 @@ Make it easier for anyone to contribute to WordPress by putting three things in 
 
 > Before contributing code to another team's project, read its CONTRIBUTING file and AI policy. Some WordPress teams don't accept AI-assisted contributions.
 
+### Readiness work during the feedback window (done 2026-12-02)
+
+This is not new features. It makes the plugin ready for the directory, or for handing over.
+
+- [x] **CI on every push and PR:** PHP syntax on 7.4–8.4, WPCS, PHP compatibility and the official Plugin Check. The first run was all green, with no Plugin Check annotations.
+- [x] **Accessibility:** axe-core (WCAG 2.2 AA plus best practices) found 0 violations on every tab and on the Dashboard widget. With real Tab key presses, all 14 stops show a visible focus indicator. Script: `tests/a11y.mjs`.
+- [x] **Translation template:** `languages/contributor-hub.pot`, with 131 strings.
+
 ### Phase 4: v0.2 "My queue" (January)
 
 Build this only if Phase 3 says to continue.

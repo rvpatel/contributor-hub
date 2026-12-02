@@ -71,16 +71,36 @@ define( 'CONTRIBUTOR_HUB_GITHUB_TOKEN', 'your-token' );
 
 ## Development
 
-Check coding standards with [WPCS](https://github.com/WordPress/WordPress-Coding-Standards):
+Every push and pull request runs these checks on GitHub:
+- PHP syntax on 7.4–8.4
+- [WPCS](https://github.com/WordPress/WordPress-Coding-Standards)
+- PHP compatibility
+- [Plugin Check](https://github.com/WordPress/plugin-check-action)
+
+To run the coding checks locally:
 
 ```bash
-phpcs --standard=phpcs.xml.dist .
+composer install
+composer lint     # WordPress Coding Standards
+composer compat   # PHP 7.4+ compatibility
 ```
 
 Run the smoke test against a local WordPress install. It makes live requests:
 
 ```bash
 php tests/smoke-test.php /path/to/wordpress
+```
+
+Run the accessibility check, which uses axe-core and real Tab key presses in headless Chrome. It expects a local site at `127.0.0.1:8899`, with the login `admin` / `password`:
+
+```bash
+node tests/a11y.mjs /path/to/chrome /tmp/chrome-profile
+```
+
+To update the translation template after changing strings:
+
+```bash
+wp i18n make-pot . languages/contributor-hub.pot --exclude=tests,build,vendor,.github
 ```
 
 ## Feedback
