@@ -27,6 +27,20 @@ Upcoming Make WordPress team meetings and beginner-friendly tasks from across th
 
 The plugin is read-only. It uses only public APIs and needs no wordpress.org or GitHub account.
 
+## Screenshots
+
+**Meetings**, shown in your own time zone:
+
+![Meetings tab listing upcoming Make WordPress meetings with team, recurrence and Slack channel](.github/screenshots/meetings.png)
+
+**Starter tasks** from across the WordPress GitHub organization:
+
+![Starter tasks tab listing good first issues with team, type and last update](.github/screenshots/starter-tasks.png)
+
+**Teams**, with where each team starts:
+
+![Teams tab listing each Make WordPress team with skills, a starting link and its handbook](.github/screenshots/teams.png)
+
 ## How it relates to other contributor tools
 
 | Tool | What it does |

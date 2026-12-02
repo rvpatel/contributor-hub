@@ -209,7 +209,7 @@ final class Meetings {
 				}
 				return sprintf(
 					/* translators: %s: Comma-separated weeks of the month, such as "1, 3". */
-					__( 'Monthly, weeks %s', 'contributor-hub' ),
+					_n( 'Monthly, week %s', 'Monthly, weeks %s', count( $weeks ), 'contributor-hub' ),
 					implode( wp_get_list_item_separator(), $weeks )
 				);
 			default:
