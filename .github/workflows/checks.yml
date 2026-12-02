@@ -1,0 +1,62 @@
+name: Checks
+
+on:
+  push:
+    branches: [ trunk ]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  php-lint:
+    name: PHP ${{ matrix.php }} syntax
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: [ '7.4', '8.0', '8.1', '8.2', '8.3', '8.4' ]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+          tools: none
+      - name: Lint every PHP file
+        run: find . -name '*.php' -not -path './vendor/*' -print0 | xargs -0 -n1 php -l
+
+  coding-standards:
+    name: Coding standards
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          coverage: none
+          tools: composer
+      - name: Install PHPCS and the WordPress standards
+        run: composer install --no-progress --no-interaction
+      - name: WordPress Coding Standards
+        run: composer lint
+      - name: PHP 7.4+ compatibility
+        run: composer compat
+
+  plugin-check:
+    name: Plugin Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build the plugin as it will be shipped
+        run: |
+          mkdir -p build/contributor-hub
+          rsync -a --exclude-from=.distignore --exclude=build ./ build/contributor-hub/
+      - uses: WordPress/plugin-check-action@v1
+        with:
+          build-dir: './build/contributor-hub'
+          slug: 'contributor-hub'
